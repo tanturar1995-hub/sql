@@ -203,7 +203,12 @@ Link if you encounter a paywall: https://archive.is/srKHV or https://web.archive
 
 Consider, for example, concepts of fariness, inequality, social structures, marginalization, intersection of technology and society, etc.
 
+***
 
-```
-Your thoughts...
-```
+Reading Qadri’s piece, I was struck by how it blurs the boundaries between computer science, anthropology, and political philosophy. It challenges the comfortable fiction that technology merely implements policy—it shows that technology is policy, written in a language of tables, fields, and constraints.
+
+Pakistan’s NADRA system demonstrates how relational databases can become relational prisons—locking people into state-approved definitions of kinship and identity. But it also points toward the possibility of reimagining digital governance—one that is inclusive, flexible, and sensitive to the diversity of human life.
+
+The real challenge, as Qadri notes, is imagination. Building digital infrastructures that respect human complexity requires collaboration between engineers, social scientists, ethicists, and the communities affected. The future of identification systems should not be about verifying who we are through rigid schemas—it should be about affirming that no single schema can ever contain who we are.
+
+***
